@@ -16,7 +16,7 @@ debug
 
 **LICENSE** : please read it
 
-**examples.php** : examples of usage
+**examples.php** : examples of usage 
 
 **print_d.php** : a file of static functions which can be called independently
     These functions will always access the same builder object.
